@@ -1,0 +1,11 @@
+{
+  "name": "حکم دل",
+  "short_name": "حکم دل",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dceeff",
+  "theme_color": "#dceeff"
+}
